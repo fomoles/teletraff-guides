@@ -1,0 +1,9 @@
+title: "TeleTraff Guides"
+description: "Практичні інструкції та розбори по Telegram-автоматизації"
+theme: minima
+baseurl: "/teletraff-guides"
+url: "https://fomoles.github.io"
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
